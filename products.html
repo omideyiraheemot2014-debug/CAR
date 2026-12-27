@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Cars — Auto Elite Motors | Quality Vehicles in Lagos</title>
+  <meta name="description" content="Browse Auto Elite Motors inventory: Toyota, Honda, Hyundai, Ford, Lexus, Mercedes-Benz, BMW and Range Rover vehicles with clear prices in Nigerian Naira.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <span class="logo-mark"><i class="fa-solid fa-car-side"></i></span>AUTO<b>ELITE</b>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="products.html">CARS</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="contact.html#testdrive" class="btn btn-gold nav-cta">ENQUIRE</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">Home / Cars</div>
+      <h1>Find Your Next Car</h1>
+      <p>From dependable everyday sedans to head-turning luxury SUVs — explore our quality-checked collection, with transparent prices in Nigerian Naira.</p>
+    </div>
+  </section>
+
+  <!-- ===== INVENTORY ===== -->
+  <section class="section section-gray">
+    <div class="container">
+      <div class="text-center">
+        <span class="eyebrow">Our Inventory</span>
+        <h2 class="section-title">Cars For Every Road & Every Budget</h2>
+        <p class="section-sub">Search by keyword, filter by brand or price, and tap Details to see the full specification.</p>
+      </div>
+
+      <div class="filters">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="search" id="carSearch" placeholder="Search Toyota, Lexus, SUV, sedan..." aria-label="Search cars">
+        </div>
+        <select class="price-select" id="priceFilter" aria-label="Filter by price">
+          <option value="all">All prices</option>
+          <option value="u15">Under ₦15M</option>
+          <option value="15-40">₦15M – ₦40M</option>
+          <option value="40-70">₦40M – ₦70M</option>
+          <option value="o70">Above ₦70M</option>
+        </select>
+      </div>
+
+      <div class="filters" aria-label="Vehicle filters">
+        <div class="filter-group" id="brandFilters"><!-- brand chips rendered by JS --></div>
+        <div class="filter-group" id="classFilters"><!-- class chips rendered by JS --></div>
+      </div>
+
+      <div class="result-count" id="resultCount">13 vehicles available</div>
+      <div class="car-grid" id="carGrid"><!-- rendered by JS --></div>
+    </div>
+  </section>
+
+  <!-- ===== BUYING HELP ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="value-grid">
+        <div class="value-card">
+          <div class="ic"><i class="fa-solid fa-magnifying-glass"></i></div>
+          <h3>1. Find Your Match</h3>
+          <p>Use the search and filters to narrow down models, brands, body types and price ranges.</p>
+        </div>
+        <div class="value-card">
+          <div class="ic"><i class="fa-solid fa-steering-wheel"></i></div>
+          <h3>2. Take a Test Drive</h3>
+          <p>Book a convenient appointment and experience your shortlisted car before you decide.</p>
+        </div>
+        <div class="value-card">
+          <div class="ic"><i class="fa-brands fa-whatsapp"></i></div>
+          <h3>3. Enquire on WhatsApp</h3>
+          <p>Ask about condition, papers, pricing or delivery directly with our sales team.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="offer-card" style="background:transparent;border-color:rgba(201,162,39,.35);">
+        <div>
+          <span class="eyebrow">Not Sure Where to Start?</span>
+          <h3>Tell Us What You Need</h3>
+          <p>Share your budget, preferred brand and usage with our team. We'll help you narrow the list and arrange a viewing.</p>
+          <a href="contact.html" class="btn btn-gold"><i class="fa-solid fa-paper-plane"></i> SPEAK WITH US</a>
+        </div>
+        <ul class="offer-list">
+          <li><i class="fa-solid fa-circle-check"></i> Personalised recommendations</li>
+          <li><i class="fa-solid fa-circle-check"></i> Transparent Naira quotes</li>
+          <li><i class="fa-solid fa-circle-check"></i> Delivery nationwide</li>
+          <li><i class="fa-solid fa-circle-check"></i> No-pressure advice</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand"><span class="logo-mark"><i class="fa-solid fa-car-side"></i></span>AUTO<b>ELITE</b></a>
+          <p class="footer-about">Auto Elite Motors is a modern car dealership in Lagos, bringing you quality vehicles — affordable to luxury — with transparent Naira pricing and service you can trust.</p>
+          <div class="social-row">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+            <li><a href="products.html"><i class="fa-solid fa-angle-right"></i> Our Cars</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Customer Support</h4>
+          <ul class="footer-links">
+            <li><a href="products.html"><i class="fa-solid fa-angle-right"></i> Browse Inventory</a></li>
+            <li><a href="contact.html#testdrive"><i class="fa-solid fa-angle-right"></i> Book Test Drive</a></li>
+            <li><a href="contact.html#faq"><i class="fa-solid fa-angle-right"></i> FAQs</a></li>
+            <li><a href="#" data-wa><i class="fa-solid fa-angle-right"></i> WhatsApp Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Info</h4>
+          <ul class="footer-contact">
+            <li><i class="fa-solid fa-location-dot"></i> Lagos, Nigeria</li>
+            <li><i class="fa-solid fa-phone"></i> +234 801 234 5678</li>
+            <li><i class="fa-solid fa-envelope"></i> info@autoelitemotors.com</li>
+            <li><i class="fa-solid fa-clock"></i> Mon–Sat, 9 AM – 6 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Auto Elite Motors. All rights reserved.</span>
+        <span>Prices are illustrative market listings in Naira and may vary by condition.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="wa-float" data-wa aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="tip">Chat with sales</span>
+  </a>
+  <button class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
